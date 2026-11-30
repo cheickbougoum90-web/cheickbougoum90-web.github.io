@@ -84,7 +84,7 @@ Ouvrir ensuite `http://localhost:8000`. Après un `git push` sur la branche `mai
 
 ## 📬 Contact
 
-[LinkedIn](https://linkedin.com/in/che%C3%AFck-abdoul-aziz-bougoum-7264243aa) · [GitHub](https://github.com/cheickbougoum90-web) · cheickbougoum90@gmail.com
+[LinkedIn](https://linkedin.com/in/cheick-bougoum) · [GitHub](https://github.com/cheickbougoum90-web) · cheickbougoum90@gmail.com
 
 ## Crédits
 
