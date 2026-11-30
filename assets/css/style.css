@@ -1,485 +1,197 @@
-/* --- 1. Variables (Modern Tech Palette) --- */
+/* Portfolio de Cheïck Abdoul Aziz BOUGOUM
+   Palette : blanc froid, encre, bleu Atlantique pour la structure,
+   ocre sahélien réservé aux résultats chiffrés. */
+
 :root {
-    /* This template uses a professional "Modern Tech" color scheme. */
-    --primary-color: #1A2A4C;   /* Midnight Blue */
-    --secondary-color: #3D5A80; /* Slate Blue */
-    --accent-color: #29B6F6;    /* Vivid Sky Blue */
+    --bg: #F5F7F6;
+    --surface: #FFFFFF;
+    --ink: #10212B;
+    --text: #1F2D33;
+    --muted: #5B6B70;
+    --line: #D9E0DE;
+    --atlantic: #0E7C7B;
+    --ochre: #C9892B;
 
-    /* --- Shared Variables (These usually don't need to change) --- */
-    --light-bg-color: #F8F9FA;
-    --white-color: #ffffff;
-    --dark-text-color: #343A40;
-    --light-text-color: #6c757d;
-    --card-bg-color: #ffffff;
-    
-    /* Fonts */
-    --font-heading: 'Playfair Display', serif;
-    --font-body: 'Lato', sans-serif;
+    --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+
+    --measure: 68ch;
+    --gutter: clamp(20px, 5vw, 48px);
 }
 
-/* --- 2. Base & Reset Styles --- */
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
+/* Base */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
 body {
-    font-family: var(--font-body);
-    font-weight: 400;
-    line-height: 1.8;
-    background-color: var(--light-bg-color);
-    color: var(--dark-text-color);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    background: var(--bg);
+    color: var(--text);
 }
 
-.container {
-    width: 90%;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 0 20px;
-}
+.container { max-width: 1080px; margin: 0 auto; padding: 0 var(--gutter); }
+img { max-width: 100%; height: auto; display: block; }
 
-a {
-    text-decoration: none;
-    color: var(--accent-color);
-    transition: all 0.3s ease-in-out;
-}
+a { color: var(--atlantic); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--ochre); outline-offset: 3px; }
 
-a:hover {
-    opacity: 0.8;
-}
+/* En-tête */
+header { background: var(--ink); color: #E8EEEC; padding: 72px 0 64px; }
 
-img {
-    max-width: 100%;
-    height: auto;
-}
-
-/* --- 3. Header --- */
-header {
-    background: var(--primary-color);
-    color: var(--white-color);
-    padding: 70px 0;
-    text-align: center;
-}
+.signal { width: min(420px, 100%); height: auto; margin-bottom: 28px; }
+.signal path { fill: none; stroke: var(--atlantic); stroke-width: 2.5; }
+.signal circle { fill: var(--ochre); }
 
 header h1 {
-    font-family: var(--font-heading);
-    font-size: 4rem;
+    font-size: clamp(2.2rem, 6vw, 3.75rem);
     font-weight: 700;
-    margin-bottom: 15px;
-    letter-spacing: 1px;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: #FFFFFF;
+    max-width: 16ch;
+    margin-bottom: 20px;
 }
 
-header p {
-    font-size: 1.3rem;
-    font-weight: 300;
-    opacity: 0.9;
-    margin-bottom: 35px;
-}
+.header-role { font-size: 1.2rem; max-width: 52ch; color: #C9D4D1; margin-bottom: 8px; }
+.header-status { font-weight: 600; color: #FFFFFF; margin-bottom: 28px; }
 
-/* --- 3.5 Social Icons --- */
-.social-links a {
-    color: var(--white-color);
-    font-size: 1.6rem;
-    margin: 0 15px;
-    transition: transform 0.3s ease, color 0.3s ease;
-    display: inline-block;
-}
+.social-links { display: flex; gap: 22px; }
+.social-links a { color: #E8EEEC; font-size: 1.5rem; text-decoration: none; }
+.social-links a:hover { color: var(--ochre); }
 
-.social-links a:hover {
-    color: var(--accent-color);
-    transform: translateY(-3px);
-}
-
-/* --- 4. Navigation --- */
+/* Navigation */
 nav {
-    background-color: rgba(26, 42, 76, 0.95); /* Adjusted for new primary color */
-    backdrop-filter: blur(5px);
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    border-bottom: 1px solid var(--secondary-color);
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(245, 247, 246, 0.96);
+    border-bottom: 1px solid var(--line);
 }
+nav ul { display: flex; gap: 28px; list-style: none; padding: 16px 0; }
+nav a { color: var(--ink); font-weight: 500; text-decoration: none; }
+nav a:hover { color: var(--atlantic); }
 
-nav ul {
-    display: flex;
-    justify-content: center;
-    list-style: none;
-    padding: 10px 0;
-}
-
-nav ul li a {
-    color: var(--white-color);
-    font-weight: 400;
-    padding: 15px 25px;
-    font-size: 1rem;
-    letter-spacing: 0.5px;
-    position: relative;
-}
-
-nav ul li a::after {
-    content: '';
-    position: absolute;
-    bottom: 10px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 0;
-    height: 2px;
-    background-color: var(--accent-color);
-    transition: width 0.4s ease;
-}
-
-nav ul li a:hover::after {
-    width: 50%;
-}
-
-/* --- 5. Sections --- */
-.section {
-    padding: 100px 0;
-}
-
+/* Sections */
+.section { padding: 80px 0 0; }
 .section h2 {
-    text-align: center;
-    font-family: var(--font-heading);
-    font-size: 3rem;
+    font-size: 1.9rem;
     font-weight: 700;
-    margin-bottom: 70px;
-    position: relative;
-    color: var(--primary-color);
+    letter-spacing: -0.01em;
+    color: var(--ink);
+    margin-bottom: 32px;
 }
 
-.section h2::after {
-    content: '';
-    position: absolute;
-    bottom: -20px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 70px;
-    height: 3px;
-    background: var(--accent-color);
-}
+/* À propos */
+.about-content { display: flex; gap: 48px; align-items: flex-start; }
+.profile-photo { width: 180px; height: 180px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.about-text { max-width: var(--measure); }
+.about-text p { margin-bottom: 16px; }
 
-/* --- 5.1 About Section --- */
-.about-content {
-    display: flex;
-    align-items: center;
-    gap: 60px;
-    max-width: 960px;
-    margin: 0 auto;
-    text-align: left;
-}
-
-.profile-photo {
-    width: 280px;
-    height: 280px;
-    border-radius: 50%;
-    object-fit: cover;
-    border: 7px solid var(--white-color);
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-}
-
-.about-text {
-    flex: 1;
-}
-
-.about-text p {
-    font-size: 1.1rem;
-    margin-bottom: 15px;
-    line-height: 1.9;
-}
-
-/* --- 5.5 Project Cards --- */
-
-/* Titres des catégories (Data Engineer, Data Scientist, Data Analyst) */
+/* Projets : lignes larges, une par projet */
 .project-category {
-    position: relative;
-    z-index: 5;                      /* reste au-dessus des cartes soulevées au survol */
-    font-family: var(--font-heading);
-    font-size: 1.6rem;
-    margin: 3rem 0 1.5rem;
-    padding-bottom: 0.5rem;
-    border-bottom: 2px solid var(--accent-color);
-    color: var(--primary-color);
-    text-align: left;
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--atlantic);
+    margin: 48px 0 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--atlantic);
 }
 
-.project-category:first-of-type {
-    margin-top: 1rem;
-}
-
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
-    gap: 40px;
-    position: relative;
-    z-index: 1;
-    padding-top: 14px;               /* espace pour l'effet de survol (12 px) */
-}
+.projects-grid { display: flex; flex-direction: column; }
 
 .project-card {
-    background: var(--card-bg-color);
-    border-radius: 5px;
-    overflow: hidden;
-    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
-    transition: transform 0.4s ease, box-shadow 0.4s ease;
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 36px;
+    padding: 32px 0;
+    border-bottom: 1px solid var(--line);
 }
 
-.project-card:hover {
-    transform: translateY(-12px);
-    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
-}
-
-.project-card img {
+.project-card > img,
+.card-visual {
     width: 100%;
-    height: 220px;
-    object-fit: cover;
+    aspect-ratio: 4 / 3;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--surface);
+}
+.project-card > img { object-fit: contain; }
+
+.card-visual {
+    display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px;
+    background: var(--ink); color: #C9D4D1; border-color: var(--ink);
+    text-align: center; padding: 20px;
+}
+.card-visual i { font-size: 2.4rem; color: var(--ochre); }
+
+.project-card-content { max-width: var(--measure); }
+.project-card-content h3 { font-size: 1.3rem; font-weight: 600; line-height: 1.3; color: var(--ink); margin-bottom: 6px; }
+.project-context { font-size: 0.95rem; color: var(--muted); font-style: italic; margin-bottom: 12px; }
+.project-card-content p { margin-bottom: 12px; }
+
+.badge-wip {
+    display: inline-block; vertical-align: middle;
+    font-size: 0.8rem; font-weight: 600;
+    color: #7A4F12; background: #F6E7CC;
+    padding: 2px 8px; border-radius: 3px; margin-left: 6px;
 }
 
-/* Image affichée en entier, sans recadrage (schémas, captures) */
-.project-card img.fit-contain {
-    object-fit: contain;
-    background: #ffffff;
-}
+.project-results { list-style: none; margin: 4px 0 16px; border-left: 3px solid var(--ochre); padding-left: 14px; }
+.project-results li { font-size: 0.98rem; font-variant-numeric: tabular-nums; color: var(--ink); padding: 3px 0; }
 
-.project-card-content {
-    padding: 30px;
-    flex-grow: 1;
-    display: flex;
-    flex-direction: column;
-}
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+.tags span { font-size: 0.85rem; color: var(--ink); border: 1px solid var(--line); background: var(--surface); padding: 2px 10px; border-radius: 3px; }
 
-.project-card-content h3 {
-    font-family: var(--font-heading);
-    font-size: 1.8rem;
-    margin-bottom: 15px;
-    color: var(--primary-color);
-}
-
-.project-card-content p {
-    color: var(--light-text-color);
-    margin-bottom: 30px;
-    flex-grow: 1;
-}
-
-.project-buttons {
-    display: flex;
-    gap: 15px;
-    margin-top: auto;
-}
+.project-buttons { display: flex; gap: 12px; }
 
 .btn {
-    display: inline-block;
-    background: var(--primary-color);
-    color: var(--white-color);
-    padding: 12px 20px;
-    border-radius: 5px;
-    font-weight: 700;
-    text-align: center;
-    transition: all 0.3s ease;
-    flex: 1;
-    letter-spacing: 0.5px;
-    border: 2px solid transparent;
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--ink); color: #FFFFFF;
+    font-family: var(--font-sans); font-weight: 600; font-size: 0.95rem;
+    padding: 10px 18px; border: none; border-radius: 4px;
+    text-decoration: none; cursor: pointer;
 }
+.btn:hover { background: var(--atlantic); }
 
-.btn:hover {
-    background: var(--accent-color);
-    color: var(--white-color);
-    transform: translateY(-2px);
-}
+.projects-more { margin-top: 28px; color: var(--muted); max-width: var(--measure); }
 
-.btn-secondary {
-    background: transparent;
-    color: var(--primary-color);
-    border: 2px solid var(--primary-color);
-}
+/* Compétences */
+.skills-table { display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px; }
+.skill-header { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 2px solid var(--atlantic); }
+.skill-header i { color: var(--atlantic); font-size: 1.2rem; }
+.skill-header h3 { font-size: 1.1rem; font-weight: 600; color: var(--ink); }
+.skill-list { list-style: none; }
+.skill-list li { padding: 8px 0; border-bottom: 1px solid var(--line); }
+.skills-certifs { margin-top: 28px; max-width: var(--measure); color: var(--muted); }
 
-.btn-secondary:hover {
-    background: var(--primary-color);
-    color: var(--white-color);
-}
-
-
-/* --- 6. Tabular Skills Section --- */
-#skills .container {
-    max-width: 1100px;
-}
-
-.skills-table {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    margin-top: 50px;
-    background-color: var(--card-bg-color);
-    padding: 40px;
-    border-radius: 8px;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.07);
-}
-
-.skill-column {
-    padding: 0 20px;
-}
-
-.skill-column:not(:last-child) {
-    border-right: 1px solid #e9ecef;
-}
-
-.skill-header {
-    display: flex;
-    align-items: center;
-    margin-bottom: 25px;
-}
-
-.skill-header i {
-    font-size: 2rem;
-    color: var(--accent-color);
-    margin-right: 15px;
-    width: 40px;
-}
-
-.skill-header h3 {
-    font-family: var(--font-heading);
-    font-size: 1.7rem;
-    color: var(--primary-color);
-}
-
-.skill-list {
-    list-style: none;
-    padding-left: 0;
-}
-
-.skill-list li {
-    padding: 12px 0;
-    font-size: 1.05rem;
-    color: var(--dark-text-color);
-    border-bottom: 1px solid #f1f3f5;
-    position: relative;
-    padding-left: 25px;
-}
-
-.skill-list li::before {
-    content: '›';
-    position: absolute;
-    left: 0;
-    top: 12px;
-    color: var(--accent-color);
-    font-weight: 700;
-    font-size: 1.2rem;
-}
-
-.skill-list li:last-child {
-    border-bottom: none;
-}
-
-/* --- 7. Contact Form --- */
-#contact .container {
-    max-width: 800px;
-}
-
-.contact-form {
-    max-width: 700px;
-    margin: 0 auto;
-    background: var(--card-bg-color);
-    padding: 40px;
-    border-radius: 8px;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.07);
-}
-
-.form-group {
-    margin-bottom: 25px;
-}
-
-.contact-form label {
-    display: block;
-    margin-bottom: 8px;
-    font-weight: 500;
-    font-size: 1rem;
-    color: var(--dark-text-color);
-}
-
+/* Contact */
+.contact-form { max-width: 620px; }
+.contact-form > p { margin-bottom: 24px; max-width: var(--measure); }
+.form-group { margin-bottom: 18px; }
+.contact-form label { display: block; font-weight: 600; margin-bottom: 6px; color: var(--ink); }
 .contact-form input,
 .contact-form textarea {
-    width: 100%;
-    padding: 15px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    font-family: var(--font-body);
-    font-size: 1rem;
-    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    width: 100%; padding: 12px 14px;
+    font: inherit; color: var(--text);
+    background: var(--surface); border: 1px solid #B9C4C1; border-radius: 4px;
 }
-
 .contact-form input:focus,
-.contact-form textarea:focus {
-    outline: none;
-    border-color: var(--accent-color);
-    box-shadow: 0 0 0 3px rgba(41, 182, 246, 0.25); /* Adjusted for new accent color */
+.contact-form textarea:focus { outline: 3px solid var(--atlantic); outline-offset: 0; border-color: var(--atlantic); }
+
+/* Pied de page */
+footer { margin-top: 96px; padding: 28px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+
+/* Écrans moyens et petits */
+@media (max-width: 860px) {
+    .project-card { grid-template-columns: 1fr; gap: 18px; }
+    .project-card > img, .card-visual { max-width: 420px; }
+    .skills-table { grid-template-columns: 1fr; gap: 28px; }
 }
 
-.contact-form button.btn {
-    width: 100%;
-    padding: 15px;
-    font-size: 1.1rem;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-    border: none;
-    cursor: pointer;
-}
-
-/* --- 8. Footer --- */
-footer {
-    background: var(--primary-color);
-    color: var(--white-color);
-    text-align: center;
-    padding: 40px 0;
-    margin-top: 80px;
-}
-
-footer p {
-    opacity: 0.7;
-}
-
-/* --- 9. Responsive Design --- */
-@media (max-width: 992px) {
-    .skills-table {
-        grid-template-columns: 1fr 1fr;
-    }
-    .skill-column:nth-child(2) {
-        border-right: none;
-    }
-}
-
-@media (max-width: 768px) {
-    header h1 {
-        font-size: 2.8rem;
-    }
-    
-    .about-content {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    #projects .container {
-        padding: 0 5px; 
-    }
-
-    .projects-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .skills-table {
-        grid-template-columns: 1fr;
-        padding: 20px;
-        gap: 40px;
-    }
-
-    .skill-column:not(:last-child) {
-        border-right: none;
-        border-bottom: 1px solid #e9ecef;
-        padding-bottom: 30px;
-    }
+@media (max-width: 600px) {
+    header { padding: 48px 0 44px; }
+    .about-content { flex-direction: column; gap: 24px; }
+    .profile-photo { width: 140px; height: 140px; }
+    nav ul { gap: 18px; overflow-x: auto; }
 }
