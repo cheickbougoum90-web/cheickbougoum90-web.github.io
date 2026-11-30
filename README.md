@@ -22,8 +22,7 @@ Chaque carte de projet renvoie vers un dépôt GitHub avec son README, ses scrip
 | Projet | Technologies | Dépôt |
 | --- | --- | --- |
 | API RESTful Airbnb NYC | Node.js, Express, Mongoose, MongoDB Atlas | [airbnb-api](https://github.com/cheickbougoum90-web/airbnb-api) |
-| ReplicaSet MongoDB : haute disponibilité et failover | MongoDB, mongosh, services Windows | [mongodb-replicaset-haute-disponibilite](https://github.com/cheickbougoum90-web/mongodb-replicaset-haute-disponibilite) |
-| Base de données répartie Oracle : fragmentation et Database Links | Oracle, SQL*Plus | [oracle-bdr-fragmentation-dblinks](https://github.com/cheickbougoum90-web/oracle-bdr-fragmentation-dblinks) |
+| ReplicaSet MongoDB : haute disponibilité et failover | MongoDB, mongosh, services Windows | [mongodb-replicaset](https://github.com/cheickbougoum90-web/mongodb-replicaset) |
 | Traitement batch et streaming avec Apache Spark sur YARN (TP guidé) | Spark, Hadoop YARN, Docker, Java, Scala | [spark-batch-streaming-yarn-docker](https://github.com/cheickbougoum90-web/spark-batch-streaming-yarn-docker) |
 | Infrastructure de virtualisation VMware ESXi 6.5 (projet d'équipe) | VMware ESXi, RAID 5, Dell PowerEdge | [esxi65-install-raid5-dell-r720](https://github.com/cheickbougoum90-web/esxi65-install-raid5-dell-r720) |
 | Analyse Big Data de ventes | Hadoop, Hive, HiveQL, Python | Dépôt à venir |
