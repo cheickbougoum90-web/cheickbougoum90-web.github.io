@@ -1,68 +1,56 @@
 # Portfolio de Cheïck Abdoul Aziz BOUGOUM
 
-**Data Engineer · Data Scientist · Data Analyst**
+**Élève ingénieur Données et IA**
 
-Site portfolio d'une page, hébergé gratuitement avec GitHub Pages : **[cheickbougoum90-web.github.io](https://cheickbougoum90-web.github.io/)**
+Site portfolio d'une page, hébergé avec GitHub Pages : **[cheickbougoum90-web.github.io](https://cheickbougoum90-web.github.io/)**
 
-Je suis élève ingénieur en dernière année à l'ESMT Dakar (spécialité Données et Intelligence Artificielle), basé à Dakar. Ce site présente mes projets, classés en trois profils, mes compétences techniques et un formulaire de contact.
-
-## À propos de ce portfolio
-
-Le site montre ma chaîne de valeur de la donnée, du stockage à la décision :
-- **Stockage et ingénierie** : bases SQL et NoSQL, bases réparties, réplication, Big Data, virtualisation.
-- **Science des données** : modèles de gradient boosting, vision par ordinateur, scoring, modèles de langage en local.
-- **Analyse décisionnelle** : ETL, data warehouse, indicateurs et cartographie.
-
-Chaque carte de projet renvoie vers un dépôt GitHub avec son README, ses scripts et son rapport, quand le dépôt est publié.
+Je suis élève ingénieur en dernière année à l'ESMT Dakar (spécialité Données et Intelligence Artificielle). Ce site présente mes projets, mes compétences et un formulaire de contact. Je recherche un **stage de fin d'études** en data engineering, data science ou IA.
 
 ## 🚀 Projets
 
-### Data Engineer
+### Data Science et IA
 
 | Projet | Technologies | Dépôt |
 | --- | --- | --- |
-| API RESTful Airbnb NYC | Node.js, Express, Mongoose, MongoDB Atlas | [airbnb-api](https://github.com/cheickbougoum90-web/airbnb-api) |
-| ReplicaSet MongoDB : haute disponibilité et failover | MongoDB, mongosh, services Windows | [mongodb-replicaset](https://github.com/cheickbougoum90-web/mongodb-replicaset) |
-| Traitement batch et streaming avec Apache Spark sur YARN (TP guidé) | Spark, Hadoop YARN, Docker, Java, Scala | [spark-batch-streaming-yarn-docker](https://github.com/cheickbougoum90-web/spark-batch-streaming-yarn-docker) |
-| Infrastructure de virtualisation VMware ESXi 6.5 (projet d'équipe) | VMware ESXi, RAID 5, Dell PowerEdge | [esxi65-install-raid5-dell-r720](https://github.com/cheickbougoum90-web/esxi65-install-raid5-dell-r720) |
-| Analyse Big Data de ventes | Hadoop, Hive, HiveQL, Python | Dépôt à venir |
-| Bases NoSQL : MongoDB et Neo4j | MongoDB, Neo4j | Dépôt à venir |
+| Assistant d'élevage 100 % local : LLM et RAG (projet d'équipe) | Ollama, Qwen3.5, ChromaDB, Gradio | [veille-llm-elevage](https://github.com/cheickbougoum90-web/veille-llm-elevage) |
+| Scoring du risque de crédit (en cours) | XGBoost, SHAP, FastAPI, Docker | [credit-risk-scoring](https://github.com/cheickbougoum90-web/credit-risk-scoring) |
+| Agents IA et LLM locaux pour le microcrédit (stage Formuloo) | Agent Framework, LangGraph, Ollama, TRL | [microcredit-llm-agents-dpo](https://github.com/cheickbougoum90-web/microcredit-llm-agents-dpo) |
+| Robustesse des détecteurs d'objets : CNN contre Transformer (binôme) | PyTorch, YOLOv8, RT-DETR | [domain-shift-detection](https://github.com/cheickbougoum90-web/domain-shift-detection) |
 
-### Data Scientist
+### Data Engineering et bases de données
 
 | Projet | Technologies | Dépôt |
 | --- | --- | --- |
-| Scoring du risque de crédit (en cours) | Python, XGBoost, SHAP, FastAPI, Docker | [credit-risk-scoring](https://github.com/cheickbougoum90-web/credit-risk-scoring) |
-| Détection de fraude Mobile Money (DataTour 2026) | Gradient boosting, PR AUC | Dépôt à venir |
-| Détection de requins par vision par ordinateur (en cours) | YOLO, CVAT, Google Colab | Dépôt à venir |
-| IA portable sur clé USB (en cours) | LLM local, OCR, outils déterministes | Dépôt à venir |
+| Traitement batch et streaming avec Spark sur YARN (TP guidé) | Spark, Hadoop YARN, Docker, Scala, Java | [spark-batch-streaming-yarn-docker](https://github.com/cheickbougoum90-web/spark-batch-streaming-yarn-docker) |
+| API REST Airbnb NYC | Node.js, Express, Mongoose, MongoDB Atlas | [airbnb-api](https://github.com/cheickbougoum90-web/airbnb-api) |
+| Haute disponibilité avec un ReplicaSet MongoDB (équipe de 3) | MongoDB, PowerShell | [mongodb-replicaset](https://github.com/cheickbougoum90-web/mongodb-replicaset) |
 
-### Data Analyst
+### Infrastructure, cloud et réseaux
 
 | Projet | Technologies | Dépôt |
 | --- | --- | --- |
-| Système d'Information Décisionnel Agricole | ETL, data warehouse | Dépôt à venir |
-| SEN-HealthMap (ANSD Hackathon 2026) | Indice composite, cartographie géospatiale | Dépôt à venir |
+| Laboratoire SDN conteneurisé | Mininet, Floodlight, FastAPI, Docker Compose | [sdn-mininet-floodlight-lab](https://github.com/cheickbougoum90-web/sdn-mininet-floodlight-lab) |
+| Virtualisation VMware ESXi 6.5 sur Dell R720 (équipe de 11) | VMware ESXi, RAID 5, Dell PowerEdge | [esxi65-install-raid5-dell-r720](https://github.com/cheickbougoum90-web/esxi65-install-raid5-dell-r720) |
 
 ## 🛠️ Compétences
 
-- **Data Engineering** : SQL (Oracle), MongoDB, Neo4j, Hadoop (HDFS, YARN), Hive, Spark, ETL et data warehouse, Docker, AWS, VMware ESXi.
-- **Data Science et IA** : Python, machine learning, gradient boosting (PR AUC), YOLO et CVAT, modèles de langage en local, systèmes experts.
-- **Data Analysis et BI** : Power BI, Tableau, modélisation de données, Microsoft 365.
+- **Data Engineering** : SQL (Oracle), MongoDB, Neo4j, Spark, Hadoop (HDFS, YARN), Hive, ETL et data warehouse, Docker, Linux, AWS.
+- **Data Science et IA** : Python, scikit-learn, XGBoost, SHAP, PyTorch, YOLOv8, RT-DETR, OpenCV, LLM en local (Ollama), RAG, agents IA, fine tuning (LoRA, DPO).
+- **Analyse et mise en service** : Power BI, Tableau, qualité des données, FastAPI, Gradio, Git, Bash, Java, C.
 
 ## 📁 Structure du dépôt
 
 ```
 cheickbougoum90-web.github.io/
-├── index.html                  Page unique du site
-├── favicon-32x32.png           Icône de l'onglet
+├── index.html                          Page unique du site
+├── favicon-32x32.png                   Icône de l'onglet
 └── assets/
-    ├── css/style.css           Styles (palette « Modern Tech »)
-    ├── js/main.js              Scripts de la page
-    ├── CV_BOUGOUM.pdf          CV téléchargeable depuis l'en-tête
+    ├── css/style.css                   Styles
+    ├── js/main.js                      Scripts de la page
+    ├── CV_Cheick_BOUGOUM_Data_IA.pdf   CV téléchargeable
     └── images/
-        ├── image_profil.JPEG   Photo de profil
-        └── projects_images/    Aperçus des cartes de projets
+        ├── image_profil.JPEG           Photo de profil
+        └── projects_images/            Aperçus des projets
 ```
 
 ## 💻 Tester le site en local
@@ -83,7 +71,7 @@ Ouvrir ensuite `http://localhost:8000`. Après un `git push` sur la branche `mai
 
 ## 📬 Contact
 
-[LinkedIn](https://linkedin.com/in/cheick-bougoum) · [GitHub](https://github.com/cheickbougoum90-web) · cheickbougoum90@gmail.com
+[LinkedIn](https://www.linkedin.com/in/cheick-bougoum) · [GitHub](https://github.com/cheickbougoum90-web) · cheickbougoum90@gmail.com
 
 ## Crédits
 
