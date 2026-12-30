@@ -122,15 +122,15 @@
             <article class="project-card">
                 <img src="assets/images/projects_images/projet-microcredit-llm.png" alt="Taux de réponses conformes avant et après alignement DPO avec terme SFT" class="fit-contain">
                 <div class="project-card-content">
-                    <h3>LLM locaux pour expliquer le risque de microcrédit</h3>
+                    <h3>Agents IA et LLM locaux pour expliquer le risque de microcrédit</h3>
                     <p class="project-context">Travaux réalisés pendant mon stage chez Formuloo.</p>
-                    <p>Trois expériences avec des modèles open source : orchestration avec routage, cache sémantique et fallbacks, système multi-agents avec orchestrateur, puis alignement DPO de Qwen3 0.6B.</p>
+                    <p>Système multi-agents où un orchestrateur coordonne trois agents spécialisés : contrôle des données, prédiction du risque et rédaction de l'avis. Complété par une architecture LLM avec routage, cache sémantique et fallbacks, puis par l'alignement DPO de Qwen3 0.6B.</p>
                     <ul class="project-results">
+                        <li>Agents : contrôles et calculs confiés au code après qu'un agent a inventé une donnée manquante</li>
                         <li>Latence médiane de 13,33 s à 1,87 s avec un seul modèle pour le routeur et les réponses</li>
-                        <li>Réponses conformes à 8 règles codées : de 0 % à 97,5 % sur 200 cas</li>
-                        <li>Données synthétiques ; limites documentées dans le README</li>
+                        <li>Alignement : de 0 % à 97,5 % de réponses conformes à 8 règles, sur 200 cas synthétiques</li>
                     </ul>
-                    <div class="tags"><span>LangGraph</span><span>Ollama</span><span>Agent Framework</span><span>TRL</span><span>LoRA</span><span>Python</span></div>
+                    <div class="tags"><span>Agents IA</span><span>Agent Framework</span><span>LangGraph</span><span>Ollama</span><span>TRL</span><span>LoRA</span><span>Python</span></div>
                     <div class="project-buttons">
                         <a href="https://github.com/cheickbougoum90-web/microcredit-llm-agents-dpo" target="_blank" rel="noopener" class="btn"><i class="fab fa-github"></i> Code source</a>
                     </div>
